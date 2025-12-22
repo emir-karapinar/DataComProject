@@ -5,7 +5,7 @@ def get_control_info(data, method):
         return calculate_parity(data, 'odd')
     elif method == "2D_PARITY":
         return calculate_2d_parity(data)
-    elif method == "CRC16":
+    elif method == "CRC32":
         return calculate_crc16(data)
     elif method == "HAMMING":
         return calculate_hamming(data)
@@ -121,3 +121,4 @@ def calculate_internet_checksum(data):
     checksum = ~checksum & 0xFFFF
 
     return format(checksum, '04X')
+
